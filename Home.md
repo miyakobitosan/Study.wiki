@@ -9,14 +9,14 @@
 産業界、学術領域、ビジネス領域の方々がどのような視点で、どのような興味を持って、情報学・数理科学の融合領域を見ているのか整理していきたい。
 ![領域 001](https://user-images.githubusercontent.com/47204412/61014323-dc353180-a3c1-11e9-85a7-83f44332ca85.jpeg)
 
-1.<h1 **Information Intelligence & Mathematic Science & Engineering** h1>
+<h2>1.Information Intelligence & Mathematic Science & Engineering </h2> 
 
 * Machine Learning
 
 * Statistic  
 
  
-2.**Information Intelligence & Mathematic Science**
+<h2>2.Information Intelligence & Mathematic Science</h2>
 
 * Information Geometry
  
@@ -24,7 +24,10 @@
 
 * Cryptography
 
-3.Information Intelligence & Engineering
+<h2> 3.Information Intelligence & Engineering </h2>
+
+
+* Algorithm and Data Structure
 
 4. Mathematic Science & Engineering
 
@@ -37,7 +40,7 @@
 * Information theory
 
 
-6.Functional Analysis
+<h2> 6.Functional Analysis  </h2>
 
 
 * Probability Theory
@@ -49,10 +52,16 @@
 * Model Construction(Physics)
 
 
-7. Python Developing
+<h2> 7. Engineering </h2>
+
+*Python developing
+
 
 * R developing
 
-* Marketing
 
+*Lisp
+
+
+* Marketing
 
