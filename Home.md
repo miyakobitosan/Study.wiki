@@ -18,37 +18,41 @@
  
 2.Information Intelligence & Mathematic Science
 
-*Information Geometry
+* Information Geometry
  
-*Optimization
+* Optimization
 
-*Cryptography
+* Cryptography
 
 
 3.Information Intelligence & Engineering
 
 
-4.
+4. Mathematic Science & Engineering
 
 * numerical experiment(Montecarlo etc.)
 
+5.
 
-* Physics
-5.Information theory
+* Information theory
+
+
 6.Functional Analysis
 
 
-*Probability Theory
+* Probability Theory
 
 
-*Topology
+* Topology
 
 
-*Model Construction(Physics)
+* Model Construction(Physics)
 
 
 7. Python Developing
-   R developing
-   Marketing
+
+* R developing
+
+* Marketing
 
 
