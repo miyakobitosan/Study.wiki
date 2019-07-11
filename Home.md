@@ -90,7 +90,6 @@
 * スパムメールの分類器
 
 
-* 
-
+* ![image](https://user-images.githubusercontent.com/47204412/61092500-76a87a00-a481-11e9-9670-46011f2f30c3.png)
 
 
