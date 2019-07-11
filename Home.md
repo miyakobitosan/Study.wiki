@@ -13,21 +13,27 @@
 
 * Machine Learning
 
-*Statistic  
+* Statistic  
 
  
-2.
+2.Information Intelligence & Mathematic Science
 
 *Information Geometry
  
-* Optimization
+*Optimization
 
-* Cryptography
+*Cryptography
 
 
-3.
-4.numerical experiment(Montecarlo etc.)
-  Physics
+3.Information Intelligence & Engineering
+
+
+4.
+
+* numerical experiment(Montecarlo etc.)
+
+
+* Physics
 5.Information theory
 6.Functional Analysis
 
