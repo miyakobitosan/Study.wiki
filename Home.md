@@ -29,13 +29,18 @@
 
 * Algorithm and Data Structure
 
-4. Mathematic Science & Engineering
+
+<h2> 4. Mathematic Science & Engineering </h2>
+
 
 * numerical experiment(Montecarlo etc.)
 
+
 * System Control
 
-5.
+
+<h2> 5.Information Intelligence</h2>
+
 
 * Information theory
 
@@ -54,13 +59,14 @@
 
 <h2> 7. Engineering </h2>
 
-*Python developing
+
+* Python developing
 
 
 * R developing
 
 
-*Lisp
+* Lisp
 
 
 * Marketing
