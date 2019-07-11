@@ -11,7 +11,9 @@
 
 <h2>1.Information Intelligence & Mathematic Science & Engineering </h2> 
 
-* Machine Learning
+* [Machine Learning](#Machine_Learning)
+
+
 
 * Statistic  
 
@@ -70,4 +72,20 @@
 
 
 * Marketing
+
+
+## Machine_Learning
+
+機械学習という技術領域について考える前に定義などを確認しておく.
+
+
+(橋本et al) サミュエルによる機械学習の古い定義は『明示的なプログラムをすることなく機械が学習できる能力を持つようにする。』としている.現代的な言い方であれば, 『経験だけから、その背後の構造を抽出し未知の状況にも適用できる能力を機械に自動的に獲得させる』こと。
+
+
+(加藤) データから自動的に学んで予測・分類などを行う仕組み.
+
+
+[技術背景](Business Perspective)：
+
+
 
