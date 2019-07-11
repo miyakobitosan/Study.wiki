@@ -85,11 +85,12 @@
 (加藤) データから自動的に学んで予測・分類などを行う仕組み. 機械学習は, 人工知能システムを実現するための一つの手段。
 
 
-[技術背景](Business Perspective)：機械学習が、注目せれるきっかけとなったと考えられるアプリケーションをあげてみる.
+[技術背景](Business Perspective)：機械学習が、注目せれるきっかけとなったと考えられるアプリケーションをあげてみる. 歴史背景については[技術動向](#表：技術動向)
 
 * スパムメールの分類器
 
+##表：技術動向
+![image](https://user-images.githubusercontent.com/47204412/61092500-76a87a00-a481-11e9-9670-46011f2f30c3.png)
 
-* ![image](https://user-images.githubusercontent.com/47204412/61092500-76a87a00-a481-11e9-9670-46011f2f30c3.png)
-
+![image](https://user-images.githubusercontent.com/47204412/61092653-19f98f00-a482-11e9-8cd0-61eb83603f31.png)
 
