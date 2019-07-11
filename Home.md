@@ -1,4 +1,4 @@
-背景：
+背景
 ***
 
 情報学と数理科学は近年の計算機の発展もあって、結びつきを深めている。
@@ -9,4 +9,20 @@
 産業界、学術領域、ビジネス領域の方々がどのような視点で、どのような興味を持って、情報学・数理科学の融合領域を見ているのか整理していきたい。
 ![領域 001](https://user-images.githubusercontent.com/47204412/61014323-dc353180-a3c1-11e9-85a7-83f44332ca85.jpeg)
 
-1.*  Machine Learning * Statistic
+1.Machine Learning 
+  Statistic
+2.Information Geometry
+  Optimization
+  Cryptography
+3.
+4.numerical experiment(Montecarlo etc.)
+  Physics
+5.Information theory
+6.Functional Analysis
+  Probability Theory
+  Model Construction(Physics)
+7. Python Developing
+   R developing
+   Marketing
+
+
