@@ -110,7 +110,7 @@ Machine Learning の手法は、大きく3つの手法に分けられる.
 
 [背景]教師なし学習が実現する技術にクラスター分析が挙げられる. クラスター分析は、そもそもアナログ情報の伝送が発端である。アナログ情報の伝送では、標本化(Sampling)および量子化(領域の分割化のこと)を用いて連続情報を離散情報として送る. この量子化の際にクラスター分析が用いられるのである. クラスター分析の主要な方法に, [k平均法](#k平均法)やLearning Vector Quantizationがある. 
 
-# <h1>Where are the  Interesting things in this technique ? </h1>
+# <h1>Where are the  Interesting points in this technique ? </h1>
 - [For Business](#business)
 - [For Research](#Research)
 - [For Research and Developing](#Research)
