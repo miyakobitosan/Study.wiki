@@ -26,6 +26,8 @@
 
 * Cryptography
 
+* Inverse Problem
+
 <h2> 3.Information Intelligence & Engineering </h2>
 
 
