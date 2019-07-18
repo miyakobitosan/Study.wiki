@@ -110,8 +110,8 @@ Machine Learning の手法は、大きく3つの手法に分けられる.
 
 
 教師あり学習の過程は次のようになる.
-[教師あり.pptx](https://github.com/miyakobitosan/Study/files/3404313/default.pptx)
 
+<img width="1067" alt="教師あり" src="https://user-images.githubusercontent.com/47204412/61421817-bcfb4e80-a943-11e9-9235-b21e8e9479da.png">
 
 ## 教師なし学習
 
